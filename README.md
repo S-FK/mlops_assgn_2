@@ -1,6 +1,6 @@
 # DistilBERT Goodreads Genre Classifier
 
-**CSL-7040 | MLOps Assignment 2 | IIT Jodhpur PGD AI Programme**
+**CSL-7040 | MLOps Assignment 2**
 
 Fine-tuning DistilBERT on the [UCSD Goodreads Book Graph](https://mengtingwan.github.io/data/goodreads.html) dataset to classify book reviews into one of **8 literary genres**. The full MLOps workflow — data pipeline, experiment tracking (W&B), and model publishing (HuggingFace Hub) — is implemented as clean, modular Python scripts that can be reproduced by anyone.
 
